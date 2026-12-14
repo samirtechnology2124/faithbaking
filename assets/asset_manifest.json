@@ -1,0 +1,142 @@
+[
+  {
+    "path": "README.txt",
+    "bytes": 1555
+  },
+  {
+    "path": "android/app_icon_concept.png",
+    "bytes": 244144
+  },
+  {
+    "path": "android/launcher_background.png",
+    "bytes": 1880
+  },
+  {
+    "path": "android/launcher_foreground_concept.png",
+    "bytes": 191415
+  },
+  {
+    "path": "banners/home_banner.png",
+    "bytes": 816376
+  },
+  {
+    "path": "banners/splash_screen_concept.png",
+    "bytes": 444391
+  },
+  {
+    "path": "categories/birthday_cakes.jpg",
+    "bytes": 97888
+  },
+  {
+    "path": "categories/bread.jpg",
+    "bytes": 93706
+  },
+  {
+    "path": "categories/cookies.jpg",
+    "bytes": 94505
+  },
+  {
+    "path": "categories/cupcakes.jpg",
+    "bytes": 98041
+  },
+  {
+    "path": "categories/doughnuts.jpg",
+    "bytes": 88506
+  },
+  {
+    "path": "categories/pastries.jpg",
+    "bytes": 90185
+  },
+  {
+    "path": "categories/special_cakes.jpg",
+    "bytes": 85203
+  },
+  {
+    "path": "icons/about.png",
+    "bytes": 47190
+  },
+  {
+    "path": "icons/back.png",
+    "bytes": 44205
+  },
+  {
+    "path": "icons/call.png",
+    "bytes": 43430
+  },
+  {
+    "path": "icons/cart.png",
+    "bytes": 46260
+  },
+  {
+    "path": "icons/categories.png",
+    "bytes": 49436
+  },
+  {
+    "path": "icons/contact.png",
+    "bytes": 49588
+  },
+  {
+    "path": "icons/home.png",
+    "bytes": 50477
+  },
+  {
+    "path": "icons/location.png",
+    "bytes": 44064
+  },
+  {
+    "path": "icons/menu.png",
+    "bytes": 37891
+  },
+  {
+    "path": "icons/offers.png",
+    "bytes": 46553
+  },
+  {
+    "path": "icons/privacy.png",
+    "bytes": 50223
+  },
+  {
+    "path": "icons/whatsapp.png",
+    "bytes": 62177
+  },
+  {
+    "path": "logo/faith_jj_logo.png",
+    "bytes": 1537551
+  },
+  {
+    "path": "products/chocolate_cupcakes.jpg",
+    "bytes": 155578
+  },
+  {
+    "path": "products/chocolate_drip_cake.jpg",
+    "bytes": 157515
+  },
+  {
+    "path": "products/fresh_bread.jpg",
+    "bytes": 128189
+  },
+  {
+    "path": "products/pink_cupcake.jpg",
+    "bytes": 129477
+  },
+  {
+    "path": "products/pink_doughnuts.jpg",
+    "bytes": 131712
+  },
+  {
+    "path": "products/pink_rose_cake.jpg",
+    "bytes": 166161
+  },
+  {
+    "path": "products/sausage_pastries.jpg",
+    "bytes": 158910
+  },
+  {
+    "path": "products/strawberry_chocolate_cake.jpg",
+    "bytes": 164494
+  },
+  {
+    "path": "source_asset_board.png",
+    "bytes": 2252420
+  }
+]
